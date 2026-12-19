@@ -1,0 +1,143 @@
+:root {
+  --nen-trang: #f4f6f9;
+  --nen-khung: rgba(255, 255, 255, 0.94);
+  --mau-trang: #ffffff;
+  --mau-do: #C62828;
+  --mau-xanh: #1565C0;
+  --vien-lich: #cccccc;
+  --vien-input: #bdbdbd;
+  --chu-nhan: #111111;
+  --nut-nen: #546E7A;
+  --nut-hover: #37474F;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 16px;
+  background-color: var(--nen-trang);
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.khung-bai {
+  width: 100%;
+  max-width: 420px;
+  background: var(--nen-khung);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+.to-lich {
+  border: 1px solid var(--vien-lich);
+  background-color: var(--mau-trang);
+  border-radius: 8px;
+  padding: 22px 16px;
+  text-align: center;
+  font-family: Cambria, "Times New Roman", serif;
+}
+
+.to-lich .nam {
+  color: var(--mau-do);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.to-lich .thang {
+  color: var(--mau-xanh);
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.to-lich .ngay {
+  color: var(--mau-do);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 6px;
+}
+
+.to-lich .thu {
+  color: var(--mau-xanh);
+  font-size: 18px;
+}
+
+.chao {
+  color: var(--mau-do);
+  font-size: 17px;
+  font-style: italic;
+  font-family: Cambria, "Times New Roman", serif;
+  text-align: center;
+  margin: 16px 0;
+}
+
+#form-lich {
+  border: 2px solid var(--mau-xanh);
+  border-radius: 8px;
+  padding: 14px 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.o-nhap label {
+  font-size: 13.5px;
+  color: var(--chu-nhan);
+}
+
+.o-nhap input {
+  width: 72px;
+  padding: 6px 8px;
+  border: 1px solid var(--vien-input);
+  border-radius: 6px;
+  text-align: center;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.o-nhap input:focus {
+  outline: none;
+  border-color: var(--mau-xanh);
+}
+
+.nut-in {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--nut-nen);
+  color: var(--mau-trang);
+  font-size: 13.5px;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nut-in:hover {
+  background-color: var(--nut-hover);
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--mau-xanh);
+  outline-offset: 2px;
+}
