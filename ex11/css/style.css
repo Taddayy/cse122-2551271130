@@ -1,3 +1,12 @@
+:root {
+  --nen-trang: #0f172a;
+  --nen-the: #1e293b;
+  --chu-chinh: #e2e8f0;
+  --chu-tieu-de: #f8fafc;
+  --chu-mo-ta: #94a3b8;
+  --mau-tieu-diem: #38bdf8;
+}
+
 *,
 *::before,
 *::after {
@@ -8,8 +17,8 @@ body {
   margin: 0;
   min-height: 100vh;
   padding: 36px 20px;
-  background-color: #0f172a;
-  color: #e2e8f0;
+  background-color: var(--nen-trang);
+  color: var(--chu-chinh);
   font-family: "Segoe UI", Arial, Helvetica, sans-serif;
 }
 
@@ -28,13 +37,13 @@ body {
   margin: 0 0 8px;
   font-size: 28px;
   font-weight: 700;
-  color: #f8fafc;
+  color: var(--chu-tieu-de);
 }
 
 .mo-ta {
   margin: 0;
   font-size: 14.5px;
-  color: #94a3b8;
+  color: var(--chu-mo-ta);
 }
 
 .luoi-anh {
@@ -45,7 +54,7 @@ body {
 
 figure {
   margin: 0;
-  background-color: #1e293b;
+  background-color: var(--nen-the);
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
@@ -54,6 +63,12 @@ figure {
 
 figure:hover {
   transform: translateY(-3px);
+}
+
+figure:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--mau-tieu-diem);
+  outline-offset: 3px;
 }
 
 figure img {
@@ -66,7 +81,7 @@ figure img {
 figcaption {
   padding: 12px 14px;
   font-size: 14px;
-  color: #e2e8f0;
+  color: var(--chu-chinh);
 }
 
 @media (max-width: 820px) {
