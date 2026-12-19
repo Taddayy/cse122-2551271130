@@ -1,0 +1,30 @@
+# Hệ điều hành (macOS / Windows / Linux)
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# Trình soạn thảo & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# Thư mục tạm, bản sao lưu & nhật ký
+node_modules/
+dist/
+.cache/
+*.log
+*.tmp
+*.bak
+
+# Không đẩy tệp đề thi PDF, thư mục tư liệu đề bài hoặc tài liệu nháp lên repository nộp bài
+Gui_SV_BTTH/
+gui_sv_btth/
+*.pdf
+*.docx
