@@ -1,0 +1,149 @@
+:root {
+  --nen-trang: #fff7ed;
+  --nen-the: #ffffff;
+  --vien-the: #fed7aa;
+  --cam-chinh: #c2410c;
+  --cam-hover: #9a3412;
+  --mau-loi: #dc2626;
+  --nen-loi: #fef2f2;
+  --mau-ok: #16a34a;
+  --chu-chinh: #1f2937;
+  --chu-nhan: #374151;
+  --chu-input: #111827;
+  --chu-phu: #6b7280;
+  --vien-input: #d1d5db;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  background-color: var(--nen-trang);
+  color: var(--chu-chinh);
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.the-dk {
+  width: 100%;
+  max-width: 560px;
+  background-color: var(--nen-the);
+  border: 1px solid var(--vien-the);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 10px 28px rgba(194, 65, 12, 0.08);
+}
+
+.the-dk h1 {
+  margin: 0 0 6px;
+  color: var(--cam-chinh);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.mo-ta {
+  margin: 0 0 22px;
+  color: var(--chu-phu);
+  font-size: 14px;
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--chu-nhan);
+}
+
+.nhom-truong input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--vien-input);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14.5px;
+  background-color: var(--nen-the);
+  color: var(--chu-input);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nhom-truong input:focus {
+  outline: none;
+  border-color: var(--cam-chinh);
+}
+
+.nhom-truong input.loi {
+  border: 2px solid var(--mau-loi);
+  background-color: var(--nen-loi);
+}
+
+.nhom-truong input.ok {
+  border: 2px solid var(--mau-ok);
+  background-color: var(--nen-the);
+}
+
+.tb {
+  min-height: 18px;
+  margin-top: 5px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.tb.loi {
+  color: var(--mau-loi);
+}
+
+.tb.ok {
+  color: var(--mau-ok);
+}
+
+.the-dk button[type="submit"] {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--cam-chinh);
+  color: var(--nen-the);
+  font-family: inherit;
+  font-size: 15.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.the-dk button[type="submit"]:hover {
+  background-color: var(--cam-hover);
+}
+
+.nhom-truong input:focus-visible,
+.the-dk button[type="submit"]:focus-visible {
+  outline: 3px solid var(--cam-chinh);
+  outline-offset: 2px;
+}
+
+.ket-qua-gui {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mau-ok);
+}
