@@ -1,0 +1,25 @@
+:root {
+  --sidebar-width: 230px;
+  --kpi-progress-height: 6px;
+  --focus-color: #0d6efd;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+}
+
+.progress {
+  --bs-progress-height: var(--kpi-progress-height);
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 2px;
+}
