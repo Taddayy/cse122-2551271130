@@ -1,0 +1,24 @@
+:root {
+  --card-img-height: 180px;
+  --focus-color: #0d6efd;
+  --card-hover-offset: -3px;
+}
+
+.card-img-top {
+  height: var(--card-img-height);
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(var(--card-hover-offset));
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 2px;
+}
