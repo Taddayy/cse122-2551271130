@@ -1,0 +1,16 @@
+:root {
+  --club-card-max-width: 720px;
+  --focus-color: #198754;
+}
+
+.club-card {
+  max-width: var(--club-card-max-width);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 2px;
+}
