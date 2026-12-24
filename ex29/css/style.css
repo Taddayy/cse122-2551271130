@@ -1,0 +1,9 @@
+:root {
+  --focus-color: #0d6efd;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 2px;
+}
