@@ -1,0 +1,20 @@
+:root {
+  --container-max-width: 900px;
+  --slide-height: 360px;
+  --focus-color: #0d6efd;
+}
+
+.container {
+  max-width: var(--container-max-width);
+}
+
+.anh-slide {
+  height: var(--slide-height);
+  object-fit: cover;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 2px;
+}
